@@ -1,0 +1,7 @@
+crewai>=1.15,<2
+ddgs
+fastapi
+uvicorn[standard]
+python-dotenv
+pytest
+httpx

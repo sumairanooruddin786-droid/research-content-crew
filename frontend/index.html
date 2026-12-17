@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NewsDesk AI: Research and Content Crew</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css"></head><body>
+<header><h1>NewsDesk AI</h1><p>Five AI agents research, write, fact-check and optimise an article on any topic.</p></header>
+<main>
+<form id="form"><input id="topic" maxlength="200" aria-label="Topic" value="Impact of Artificial Intelligence in Healthcare">
+<button class="go">Start the crew</button></form>
+<p id="status" role="status"></p>
+<ol id="steps"></ol>
+<nav id="tabs"></nav>
+<article id="view"><p class="hint">Enter a topic and start the crew. Each agent's work appears here as it finishes.</p></article>
+<div id="actions" hidden><button id="copy">Copy report</button><button id="save">Download .md</button></div>
+</main><script src="/app.js"></script></body></html>
