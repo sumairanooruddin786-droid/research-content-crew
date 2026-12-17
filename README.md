@@ -1,6 +1,6 @@
 # 📰 NewsDesk AI: Research and Content Creation Crew
 
-![CI](https://github.com/YOUR_USERNAME/research-content-crew/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/sumairanooruddin786-droid/research-content-crew/actions/workflows/ci.yml/badge.svg)
 
 An AI content platform built with **CrewAI**. Enter a topic such as *Impact of Artificial Intelligence in Healthcare* and five agents research it, plan, write, fact-check and optimise an article. GitHub Actions tests every code update.
 
